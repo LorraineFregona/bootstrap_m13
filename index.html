@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motos Custom</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">Motos Custom</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Modelos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Sobre</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contato</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div id="motoCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#motoCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#motoCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#motoCarousel" data-bs-slide-to="2"></button>
+            <button type="button" data-bs-target="#motoCarousel" data-bs-slide-to="3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="carrosel1.jpg" class="d-block w-100" alt="Royal Enfield Meteor 350">
+                <div class="carousel-caption d-none d-md-block">
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="carrosel2.jpg" class="d-block w-100" alt="Harley Davidson">
+                <div class="carousel-caption d-none d-md-block">
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="carrosel3.jpg" class="d-block w-100" alt="Kawasaki Eliminator 500">
+                <div class="carousel-caption d-none d-md-block">
+                </div>
+            </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#motoCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#motoCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <div class="container mt-5">
+        <h2 class="text-center mb-4">Modelos em Destaque</h2>
+        <div class="row">
+
+            <div class="col-12 col-md-6 col-lg-4 mb-4">
+                <div class="card h-100">
+                    <img src="royal.jpg" class="card-img-top" alt="Royal Enfield Meteor 350">
+                    <div class="card-body">
+                        <h5 class="card-title">Royal Enfield Meteor 350</h5>
+                        <p class="card-text">
+                            <ul>
+                                <li><strong>Motor:</strong> 349cc, monocilíndrico, arrefecido a ar</li>
+                                <li><strong>Potência:</strong> 20.2 HP @ 6100 rpm</li>
+                                <li><strong>Torque:</strong> 27 Nm @ 4000 rpm</li>
+                                <li><strong>Peso:</strong> 191 kg</li>
+                                <li><strong>Tanque:</strong> 15 litros</li>
+                                <li><strong>Estilo:</strong> Cruiser moderno</li>
+                            </ul>
+                        </p>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-muted">Preço a partir de R$ 25.990</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4 mb-4">
+                <div class="card h-100">
+                    <img src="harley.jpg" class="card-img-top" alt="Harley Davidson">
+                    <div class="card-body">
+                        <h5 class="card-title">Harley Davidson</h5>
+                        <p class="card-text">
+                            <ul>
+                                <li><strong>Motor:</strong> Vários modelos disponíveis</li>
+                                <li><strong>Potência:</strong> Varia conforme o modelo</li>
+                                <li><strong>Torque:</strong> Alto torque em baixas rotações</li>
+                                <li><strong>Peso:</strong> Geralmente acima de 250kg</li>
+                                <li><strong>Tanque:</strong> Grande capacidade</li>
+                                <li><strong>Estilo:</strong> Cruiser clássico americano</li>
+                            </ul>
+                        </p>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-muted">Preços variados</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4 mb-4">
+                <div class="card h-100">
+                    <img src="kawasaki.jpg" class="card-img-top" alt="Kawasaki Eliminator 500">
+                    <div class="card-body">
+                        <h5 class="card-title">Kawasaki Eliminator 500</h5>
+                        <p class="card-text">
+                            <ul>
+                                <li><strong>Motor:</strong> 451cc, bicilíndrico paralelo, refrigerado a líquido</li>
+                                <li><strong>Potência:</strong> 45 HP @ 9000 rpm</li>
+                                <li><strong>Torque:</strong> 42.6 Nm @ 6000 rpm</li>
+                                <li><strong>Peso:</strong> 176 kg</li>
+                                <li><strong>Tanque:</strong> 12 litros</li>
+                                <li><strong>Estilo:</strong> Cruiser esportivo</li>
+                            </ul>
+                        </p>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-muted">Preço a partir de R$ 35.990</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4 mb-4">
+                <div class="card h-100">
+                    <img src="honda.jpg" class="card-img-top" alt="Honda Rebel 500">
+                    <div class="card-body">
+                        <h5 class="card-title">Honda Rebel 500</h5>
+                        <p class="card-text">
+                            <ul>
+                                <li><strong>Motor:</strong> 471cc, bicilíndrico paralelo, refrigerado a líquido</li>
+                                <li><strong>Potência:</strong> 46 HP @ 8500 rpm</li>
+                                <li><strong>Torque:</strong> 43 Nm @ 6000 rpm</li>
+                                <li><strong>Peso:</strong> 190 kg</li>
+                                <li><strong>Tanque:</strong> 11.2 litros</li>
+                                <li><strong>Estilo:</strong> Bobber moderno</li>
+                            </ul>
+                        </p>
+                    </div>
+                    <div class="card-footer">
+                        <small class="text-muted">Preço a partir de R$ 38.900</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white mt-5 py-4">
+        <div class="container text-center">
+            <p>&copy; 2023 Motos Custom - Todos os direitos reservados</p>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="script.js"></script>
+</body>
+</html>
